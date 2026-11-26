@@ -1,0 +1,18 @@
+{
+  "name": "mirafriends-social-p2p-server",
+  "version": "2.9.1",
+  "private": true,
+  "description": "API social do Mirafriends com contas, Miracodes, perfis, publicacoes e sinalizacao WebRTC P2P efemera.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "check": "node --check server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "pg": "^8.13.1",
+    "ws": "^8.18.0"
+  }
+}
